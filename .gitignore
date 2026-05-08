@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+storage/
+extraction.db
+test_tmp/
+.pytest_tmp/
+pytest-cache-files-*/
+tests_workdir/

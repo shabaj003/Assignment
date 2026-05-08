@@ -1,0 +1,17 @@
+name: Aadhaar Card
+default_output_fields:
+  - name
+  - aadhaar_number
+  - dob
+  - gender
+  - address
+field_descriptions:
+  name: Full name of card holder.
+  aadhaar_number: 12-digit Aadhaar number.
+  dob: Date of birth in any visible format.
+  gender: Gender as printed on the card.
+  address: Address block if present.
+regex_patterns:
+  aadhaar_number: "\\b\\d{4}\\s?\\d{4}\\s?\\d{4}\\b"
+  dob: "\\b\\d{2}[/-]\\d{2}[/-]\\d{4}\\b|\\b\\d{4}[/-]\\d{2}[/-]\\d{2}\\b"
+  gender: "\\b(Male|Female|MALE|FEMALE)\\b"

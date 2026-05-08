@@ -1,0 +1,18 @@
+name: Driving Licence
+default_output_fields:
+  - name
+  - licence_number
+  - dob
+  - issue_date
+  - expiry_date
+field_descriptions:
+  name: Name of licence holder.
+  licence_number: Driving licence number.
+  dob: Date of birth.
+  issue_date: Licence issue date.
+  expiry_date: Licence expiry/validity date.
+regex_patterns:
+  licence_number: "\\b[A-Z]{2}\\d{2}\\s?\\d{11}\\b|\\b[A-Z0-9-]{8,20}\\b"
+  dob: "\\b\\d{2}[/-]\\d{2}[/-]\\d{4}\\b"
+  issue_date: "\\b\\d{2}[/-]\\d{2}[/-]\\d{4}\\b"
+  expiry_date: "\\b\\d{2}[/-]\\d{2}[/-]\\d{4}\\b"

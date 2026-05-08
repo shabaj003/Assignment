@@ -1,0 +1,18 @@
+name: Invoice
+default_output_fields:
+  - vendor_name
+  - invoice_number
+  - invoice_date
+  - due_date
+  - total_amount
+field_descriptions:
+  vendor_name: Name of vendor/seller issuing the invoice.
+  invoice_number: Unique invoice number.
+  invoice_date: Invoice issue date.
+  due_date: Invoice payment due date.
+  total_amount: Total payable amount.
+regex_patterns:
+  invoice_number: "(?i)(invoice\\s*(no|number|#)\\s*[:\\-]?\\s*[A-Z0-9-]+)"
+  invoice_date: "(?i)(invoice\\s*date\\s*[:\\-]?\\s*\\d{2}[/-]\\d{2}[/-]\\d{2,4})"
+  due_date: "(?i)(due\\s*date\\s*[:\\-]?\\s*\\d{2}[/-]\\d{2}[/-]\\d{2,4})"
+  total_amount: "(?i)(total\\s*(amount)?\\s*[:\\-]?\\s*[$₹]?\\s*\\d+[\\d,]*(\\.\\d{1,2})?)"

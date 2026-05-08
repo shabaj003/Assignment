@@ -1,0 +1,17 @@
+name: Passport
+default_output_fields:
+  - name
+  - passport_number
+  - nationality
+  - dob
+  - date_of_expiry
+field_descriptions:
+  name: Passport holder full name.
+  passport_number: Passport number (alphanumeric).
+  nationality: Nationality printed on passport.
+  dob: Date of birth.
+  date_of_expiry: Passport expiry date.
+regex_patterns:
+  passport_number: "\\b[A-Z][0-9]{7}\\b|\\b[A-Z0-9]{8,9}\\b"
+  dob: "\\b\\d{2}[/-]\\d{2}[/-]\\d{4}\\b|\\b\\d{2}\\s[A-Z]{3}\\s\\d{4}\\b"
+  date_of_expiry: "\\b\\d{2}[/-]\\d{2}[/-]\\d{4}\\b|\\b\\d{2}\\s[A-Z]{3}\\s\\d{4}\\b"
